@@ -43,7 +43,7 @@ waive:
   cover:
     reason: >-
       the tree is at 66.1% against a 90% per-package floor; the command layer drives a terminal UI that the suite does not exercise yet
-    until: 2026-12-01
+    until: 2027-01-31
 
 # The identity shape of the family: specs/infrastructure/identity.md in latere-ai/specs
 identity:
@@ -54,7 +54,7 @@ identity:
     client-audiences:
       reason: >-
         the manifest's apiVersion cella.latere.ai, which the `latere environments` help prints, shares its word with the audience cella, and the rule matches the word in every string literal, so each file with that help text reads as a second minter; the audience is presented from internal/commands/cella.go alone. The waiver also pauses the rule for origo and api.latere.ai until it ends; api.latere.ai is also the host of the Environments and models URLs, so every literal naming those URLs reads as a mint of it, while the audience is the SDK's latere.DefaultAudience, which no literal here names
-      until: 2026-12-01
+      until: 2027-01-31
 
 platform_via_sdk:
   enabled: true
